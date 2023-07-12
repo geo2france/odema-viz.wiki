@@ -15,7 +15,7 @@ https://www.geo2france.fr/geoserver/odema/ows
 
 `OUTPUTFORMAT=application/json` : format en sortie (voir https://docs.geoserver.org/stable/en/user/services/wfs/outputformats.html )
 
-`CQL_FILTER=monchamps%3Dmavaleur` : filtrer avec une expression proche de la clause WHERE du SQL (https://docs.geoserver.org/2.22.x/en/user/services/wfs/vendor.html#cql-filters). Ici on filtrera le plus souvent sur les champs `guid_indicateur` et `id_territoire`. Idéalement, l'expression est encodée (_URL encoding_).
+`CQL_FILTER=monchamps%3Dmavaleur` : filtrer avec une expression proche de la clause WHERE du SQL (https://docs.geoserver.org/2.22.x/en/user/services/wfs/vendor.html#cql-filters). Ici on filtrera le plus souvent sur les champs `guid_indicateur` et `id_territoire`. Idéalement, l'expression est encodée (_[URL encoding](https://www.urlencoder.org/)_).
 
 `PROPERTYNAME=col1,col2` : pour ne récupérer que certaines propriétés (pour alléger le résultat, surtout utile si la géométrie n'est pas nécessaire).
 
